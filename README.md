@@ -9,4 +9,5 @@ Aquí guardamos el código de la web del club y de la app con la que entrenamos:
 - **Web:** [anvilstrength.es](https://anvilstrength.es)
 - **Competiciones:** [anvilstrength.es/competiciones](https://anvilstrength.es/competiciones)
 - **Instagram:** [@anvilstrength_](https://www.instagram.com/anvilstrength_)
-- **Código:** [anvil-strength](https://github.com/anvilstrengthclub/anvil-strength)
+
+¿Has visto un fallo de seguridad? [Avísanos en privado](https://github.com/anvilstrengthclub/.github/blob/main/SECURITY.md).
